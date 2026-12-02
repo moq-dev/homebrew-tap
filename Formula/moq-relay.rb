@@ -1,24 +1,24 @@
 class MoqRelay < Formula
   desc "Clusterable relay server for Media over QUIC"
   homepage "https://moq.dev"
-  version "0.17.16"
+  version "0.17.19"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
       url "https://github.com/moq-dev/moq/releases/download/moq-relay-v#{version}/moq-relay-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "9504d35aadc5a72d5874428525ee20dec6f3bb89fa4897be05f375cb62038dd3"
+      sha256 "d607aea793372258dc7ac83f40c71b10c76e2d46b2d21e6b1d5caf9633da8ec0"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/moq-dev/moq/releases/download/moq-relay-v#{version}/moq-relay-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5f9ebe53d05fa1e2754566d632e3e8919e5d679aca6c8de755c172451dbaef30"
+      sha256 "614994c728142f26d1e0a9ff989d0eb3df91bb9e9f76d1b5ee96dd90b1b0d6bb"
     end
     on_intel do
       url "https://github.com/moq-dev/moq/releases/download/moq-relay-v#{version}/moq-relay-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8bc38fe60a8e5543729a42727eb143746526f7c3f1e4361e4c8661e9a8004074"
+      sha256 "4a71a2f7b21a003321ae77534178fae2f363fdeac236d8a77bc05e796b785839"
     end
   end
 
