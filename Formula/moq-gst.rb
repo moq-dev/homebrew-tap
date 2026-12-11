@@ -1,7 +1,7 @@
 class MoqGst < Formula
   desc "GStreamer plugin for publishing and subscribing to Media over QUIC"
   homepage "https://moq.dev"
-  version "0.22.2"
+  version "0.22.3"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on "gstreamer"
@@ -9,18 +9,18 @@ class MoqGst < Formula
   on_macos do
     on_arm do
       url "https://github.com/moq-dev/moq/releases/download/moq-gst-v#{version}/moq-gst-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "5192ae2f7379cb9cde296d101257054fd66eda7e9e93eab03e6947133876d990"
+      sha256 "6be91df1c373d8b39529140de1519acb2034d017b7c008ab369e72281213a5a0"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/moq-dev/moq/releases/download/moq-gst-v#{version}/moq-gst-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "4a67de911a98c0fdb3dd1e5f5d41972586cac0c2a4cee56ba5e0ff5190444221"
+      sha256 "ee96f537fad35c6d6a514e1e97e4740e99c37c90e2e87dc6a0a320227f2e0cf7"
     end
     on_intel do
       url "https://github.com/moq-dev/moq/releases/download/moq-gst-v#{version}/moq-gst-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b3e5a90bbef2576cdad876a84204db1f167dd55b3b913e29cb74ad53524392ec"
+      sha256 "c1add9d07df75e6fd75eceb38b219e0989801ccad602e9eccc62d6d8d75b9ea1"
     end
   end
 
